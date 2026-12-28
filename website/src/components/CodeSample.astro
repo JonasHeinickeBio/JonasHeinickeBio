@@ -1,0 +1,31 @@
+---
+import { Code } from 'astro:components';
+
+const code = `from pyeuropepmc import SearchClient
+
+query = 'TITLE:"post-exertional malaise" AND OPEN_ACCESS:y'
+with SearchClient() as search:
+    hits = search.search_and_parse(query, pageSize=3)
+
+for hit in hits:
+    print(hit["pmcid"], hit["title"])`;
+
+// Output of the code above, run on 28 December 2026
+const output = [
+  ['PMC13699314', 'Development and Primary Validation of the Vienna Post-Exertional Malaise Assessment Questionnaire'],
+  ['PMC13744550', 'Development and initial content validation of the Vienna post-exertional malaise questionnaire: an iterative mixed-methods study.'],
+  ['PMC13507680', 'Fragile mitophagy in long COVID: a proposed recovery-failure endotype for post-exertional malaise.'],
+];
+---
+<div class="code-sample overflow-hidden rounded-xl border border-line bg-card font-mono text-[0.8125rem] leading-6">
+  <Code code={code} lang="python" themes={{ light: 'github-light', dark: 'github-dark' }} />
+  <ul class="border-t border-line px-4 py-3 text-xs leading-6" aria-label="Output">
+    {output.map(([id, title]) => (
+      <li class="truncate"><a class="text-accent hover:underline" href={`https://europepmc.org/article/PMC/${id}`}>{id}</a> {title}</li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .code-sample :global(pre) { padding: 1rem; overflow-x: auto; }
+</style>

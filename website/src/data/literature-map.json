@@ -1,0 +1,2166 @@
+{
+ "date": "2026-12-27",
+ "total": 9007,
+ "nodes": [
+  {
+   "id": "pem",
+   "label": "Post-exertional malaise",
+   "group": "symptom",
+   "small": true,
+   "papers": 531,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"post-exertional malaise\" OR TITLE_ABS:\"postexertional malaise\" OR TITLE_ABS:\"post-exertional symptom exacerbation\")"
+  },
+  {
+   "id": "cognition",
+   "label": "Brain fog",
+   "group": "symptom",
+   "small": true,
+   "papers": 442,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"brain fog\" OR TITLE_ABS:\"cognitive impairment\" OR TITLE_ABS:\"cognitive dysfunction\")"
+  },
+  {
+   "id": "sleep",
+   "label": "Sleep",
+   "group": "symptom",
+   "small": true,
+   "papers": 521,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"unrefreshing sleep\" OR TITLE_ABS:\"sleep disturbance\" OR TITLE_ABS:\"sleep disturbances\" OR TITLE_ABS:\"sleep quality\" OR TITLE_ABS:\"insomnia\")"
+  },
+  {
+   "id": "pain",
+   "label": "Pain",
+   "group": "symptom",
+   "small": true,
+   "papers": 1396,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"pain\" OR TITLE_ABS:\"myalgia\")"
+  },
+  {
+   "id": "orthostatic",
+   "label": "Orthostatic intolerance",
+   "group": "symptom",
+   "small": true,
+   "papers": 310,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"orthostatic intolerance\" OR TITLE_ABS:\"postural orthostatic tachycardia syndrome\" OR TITLE_ABS:\"postural tachycardia syndrome\")"
+  },
+  {
+   "id": "depression",
+   "label": "Depression",
+   "group": "symptom",
+   "small": false,
+   "papers": 1200,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"depression\" OR TITLE_ABS:\"depressive symptoms\")"
+  },
+  {
+   "id": "nk",
+   "label": "NK cells",
+   "group": "biology",
+   "small": true,
+   "papers": 166,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"natural killer\" OR TITLE_ABS:\"NK cell\" OR TITLE_ABS:\"NK cells\")"
+  },
+  {
+   "id": "mito",
+   "label": "Mitochondria",
+   "group": "biology",
+   "small": true,
+   "papers": 333,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"mitochondria\" OR TITLE_ABS:\"mitochondrial\")"
+  },
+  {
+   "id": "autoab",
+   "label": "Autoantibodies",
+   "group": "biology",
+   "small": true,
+   "papers": 138,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"autoantibodies\" OR TITLE_ABS:\"autoantibody\")"
+  },
+  {
+   "id": "cytokines",
+   "label": "Cytokines",
+   "group": "biology",
+   "small": true,
+   "papers": 395,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"cytokine\" OR TITLE_ABS:\"cytokines\")"
+  },
+  {
+   "id": "gut",
+   "label": "Gut microbiome",
+   "group": "biology",
+   "small": false,
+   "papers": 150,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"microbiome\" OR TITLE_ABS:\"microbiota\")"
+  },
+  {
+   "id": "endothelium",
+   "label": "Endothelium",
+   "group": "biology",
+   "small": false,
+   "papers": 87,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"endothelial\" OR TITLE_ABS:\"endothelium\")"
+  },
+  {
+   "id": "cortisol",
+   "label": "Cortisol",
+   "group": "biology",
+   "small": false,
+   "papers": 296,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"cortisol\" OR TITLE_ABS:\"HPA axis\" OR TITLE_ABS:\"hypothalamic-pituitary-adrenal\")"
+  },
+  {
+   "id": "autonomic",
+   "label": "Autonomic nervous system",
+   "group": "biology",
+   "small": false,
+   "papers": 568,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"autonomic\" OR TITLE_ABS:\"dysautonomia\" OR TITLE_ABS:\"heart rate variability\")"
+  },
+  {
+   "id": "oxidative",
+   "label": "Oxidative stress",
+   "group": "biology",
+   "small": false,
+   "papers": 210,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"oxidative stress\")"
+  },
+  {
+   "id": "metabolomics",
+   "label": "Metabolomics",
+   "group": "biology",
+   "small": false,
+   "papers": 180,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"metabolomics\" OR TITLE_ABS:\"metabolomic\" OR TITLE_ABS:\"metabolites\")"
+  },
+  {
+   "id": "longcovid",
+   "label": "Long COVID",
+   "group": "condition",
+   "small": true,
+   "papers": 741,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"long COVID\" OR TITLE_ABS:\"post-COVID\" OR TITLE_ABS:\"post-acute sequelae\")"
+  },
+  {
+   "id": "ebv",
+   "label": "Epstein–Barr virus",
+   "group": "condition",
+   "small": true,
+   "papers": 252,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"Epstein-Barr\" OR TITLE_ABS:\"EBV\")"
+  },
+  {
+   "id": "hhv6",
+   "label": "HHV-6",
+   "group": "condition",
+   "small": false,
+   "papers": 118,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"HHV-6\" OR TITLE_ABS:\"human herpesvirus 6\" OR TITLE_ABS:\"human herpesvirus-6\")"
+  },
+  {
+   "id": "enterovirus",
+   "label": "Enteroviruses",
+   "group": "condition",
+   "small": false,
+   "papers": 54,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"enterovirus\" OR TITLE_ABS:\"enteroviruses\" OR TITLE_ABS:\"enteroviral\")"
+  },
+  {
+   "id": "fibromyalgia",
+   "label": "Fibromyalgia",
+   "group": "condition",
+   "small": true,
+   "papers": 1263,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"fibromyalgia\")"
+  },
+  {
+   "id": "ibs",
+   "label": "Irritable bowel",
+   "group": "condition",
+   "small": false,
+   "papers": 380,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"irritable bowel\")"
+  },
+  {
+   "id": "cbt",
+   "label": "Behavioural therapy",
+   "group": "treatment",
+   "small": false,
+   "papers": 401,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"cognitive behaviour therapy\" OR TITLE_ABS:\"cognitive behavior therapy\" OR TITLE_ABS:\"cognitive behavioural therapy\" OR TITLE_ABS:\"cognitive behavioral therapy\")"
+  },
+  {
+   "id": "exercise",
+   "label": "Graded exercise",
+   "group": "treatment",
+   "small": false,
+   "papers": 203,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"graded exercise\")"
+  },
+  {
+   "id": "pacing",
+   "label": "Pacing",
+   "group": "treatment",
+   "small": false,
+   "papers": 107,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"pacing\")"
+  },
+  {
+   "id": "rituximab",
+   "label": "Rituximab",
+   "group": "treatment",
+   "small": false,
+   "papers": 29,
+   "query": "(TITLE_ABS:\"chronic fatigue syndrome\" OR TITLE_ABS:\"myalgic encephalomyelitis\" OR TITLE_ABS:\"ME/CFS\") AND (TITLE_ABS:\"rituximab\")"
+  }
+ ],
+ "links": [
+  {
+   "source": "pem",
+   "target": "cognition",
+   "papers": 145,
+   "lift": 5.56
+  },
+  {
+   "source": "pem",
+   "target": "sleep",
+   "papers": 115,
+   "lift": 3.74
+  },
+  {
+   "source": "pem",
+   "target": "pain",
+   "papers": 148,
+   "lift": 1.8
+  },
+  {
+   "source": "pem",
+   "target": "orthostatic",
+   "papers": 75,
+   "lift": 4.1
+  },
+  {
+   "source": "pem",
+   "target": "depression",
+   "papers": 29,
+   "lift": 0.41
+  },
+  {
+   "source": "pem",
+   "target": "nk",
+   "papers": 10,
+   "lift": 1.02
+  },
+  {
+   "source": "pem",
+   "target": "mito",
+   "papers": 63,
+   "lift": 3.21
+  },
+  {
+   "source": "pem",
+   "target": "autoab",
+   "papers": 18,
+   "lift": 2.21
+  },
+  {
+   "source": "pem",
+   "target": "cytokines",
+   "papers": 29,
+   "lift": 1.25
+  },
+  {
+   "source": "pem",
+   "target": "gut",
+   "papers": 25,
+   "lift": 2.83
+  },
+  {
+   "source": "pem",
+   "target": "endothelium",
+   "papers": 20,
+   "lift": 3.9
+  },
+  {
+   "source": "pem",
+   "target": "cortisol",
+   "papers": 19,
+   "lift": 1.09
+  },
+  {
+   "source": "pem",
+   "target": "autonomic",
+   "papers": 110,
+   "lift": 3.28
+  },
+  {
+   "source": "pem",
+   "target": "oxidative",
+   "papers": 31,
+   "lift": 2.5
+  },
+  {
+   "source": "pem",
+   "target": "metabolomics",
+   "papers": 30,
+   "lift": 2.83
+  },
+  {
+   "source": "pem",
+   "target": "longcovid",
+   "papers": 164,
+   "lift": 3.75
+  },
+  {
+   "source": "pem",
+   "target": "ebv",
+   "papers": 12,
+   "lift": 0.81
+  },
+  {
+   "source": "pem",
+   "target": "hhv6",
+   "papers": 1,
+   "lift": 0.14
+  },
+  {
+   "source": "pem",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "pem",
+   "target": "fibromyalgia",
+   "papers": 32,
+   "lift": 0.43
+  },
+  {
+   "source": "pem",
+   "target": "ibs",
+   "papers": 7,
+   "lift": 0.31
+  },
+  {
+   "source": "pem",
+   "target": "cbt",
+   "papers": 17,
+   "lift": 0.72
+  },
+  {
+   "source": "pem",
+   "target": "exercise",
+   "papers": 15,
+   "lift": 1.25
+  },
+  {
+   "source": "pem",
+   "target": "pacing",
+   "papers": 24,
+   "lift": 3.8
+  },
+  {
+   "source": "pem",
+   "target": "rituximab",
+   "papers": 3,
+   "lift": 1.75
+  },
+  {
+   "source": "cognition",
+   "target": "sleep",
+   "papers": 105,
+   "lift": 4.11
+  },
+  {
+   "source": "cognition",
+   "target": "pain",
+   "papers": 145,
+   "lift": 2.12
+  },
+  {
+   "source": "cognition",
+   "target": "orthostatic",
+   "papers": 77,
+   "lift": 5.06
+  },
+  {
+   "source": "cognition",
+   "target": "depression",
+   "papers": 77,
+   "lift": 1.31
+  },
+  {
+   "source": "cognition",
+   "target": "nk",
+   "papers": 7,
+   "lift": 0.86
+  },
+  {
+   "source": "cognition",
+   "target": "mito",
+   "papers": 40,
+   "lift": 2.45
+  },
+  {
+   "source": "cognition",
+   "target": "autoab",
+   "papers": 12,
+   "lift": 1.77
+  },
+  {
+   "source": "cognition",
+   "target": "cytokines",
+   "papers": 32,
+   "lift": 1.65
+  },
+  {
+   "source": "cognition",
+   "target": "gut",
+   "papers": 17,
+   "lift": 2.31
+  },
+  {
+   "source": "cognition",
+   "target": "endothelium",
+   "papers": 16,
+   "lift": 3.75
+  },
+  {
+   "source": "cognition",
+   "target": "cortisol",
+   "papers": 13,
+   "lift": 0.89
+  },
+  {
+   "source": "cognition",
+   "target": "autonomic",
+   "papers": 80,
+   "lift": 2.87
+  },
+  {
+   "source": "cognition",
+   "target": "oxidative",
+   "papers": 20,
+   "lift": 1.94
+  },
+  {
+   "source": "cognition",
+   "target": "metabolomics",
+   "papers": 27,
+   "lift": 3.06
+  },
+  {
+   "source": "cognition",
+   "target": "longcovid",
+   "papers": 134,
+   "lift": 3.69
+  },
+  {
+   "source": "cognition",
+   "target": "ebv",
+   "papers": 12,
+   "lift": 0.97
+  },
+  {
+   "source": "cognition",
+   "target": "hhv6",
+   "papers": 3,
+   "lift": 0.52
+  },
+  {
+   "source": "cognition",
+   "target": "enterovirus",
+   "papers": 1,
+   "lift": 0.38
+  },
+  {
+   "source": "cognition",
+   "target": "fibromyalgia",
+   "papers": 45,
+   "lift": 0.73
+  },
+  {
+   "source": "cognition",
+   "target": "ibs",
+   "papers": 17,
+   "lift": 0.91
+  },
+  {
+   "source": "cognition",
+   "target": "cbt",
+   "papers": 7,
+   "lift": 0.36
+  },
+  {
+   "source": "cognition",
+   "target": "exercise",
+   "papers": 3,
+   "lift": 0.3
+  },
+  {
+   "source": "cognition",
+   "target": "pacing",
+   "papers": 14,
+   "lift": 2.67
+  },
+  {
+   "source": "cognition",
+   "target": "rituximab",
+   "papers": 3,
+   "lift": 2.11
+  },
+  {
+   "source": "sleep",
+   "target": "pain",
+   "papers": 219,
+   "lift": 2.71
+  },
+  {
+   "source": "sleep",
+   "target": "orthostatic",
+   "papers": 45,
+   "lift": 2.51
+  },
+  {
+   "source": "sleep",
+   "target": "depression",
+   "papers": 158,
+   "lift": 2.28
+  },
+  {
+   "source": "sleep",
+   "target": "nk",
+   "papers": 9,
+   "lift": 0.94
+  },
+  {
+   "source": "sleep",
+   "target": "mito",
+   "papers": 26,
+   "lift": 1.35
+  },
+  {
+   "source": "sleep",
+   "target": "autoab",
+   "papers": 7,
+   "lift": 0.88
+  },
+  {
+   "source": "sleep",
+   "target": "cytokines",
+   "papers": 27,
+   "lift": 1.18
+  },
+  {
+   "source": "sleep",
+   "target": "gut",
+   "papers": 11,
+   "lift": 1.27
+  },
+  {
+   "source": "sleep",
+   "target": "endothelium",
+   "papers": 5,
+   "lift": 0.99
+  },
+  {
+   "source": "sleep",
+   "target": "cortisol",
+   "papers": 26,
+   "lift": 1.52
+  },
+  {
+   "source": "sleep",
+   "target": "autonomic",
+   "papers": 80,
+   "lift": 2.43
+  },
+  {
+   "source": "sleep",
+   "target": "oxidative",
+   "papers": 9,
+   "lift": 0.74
+  },
+  {
+   "source": "sleep",
+   "target": "metabolomics",
+   "papers": 13,
+   "lift": 1.25
+  },
+  {
+   "source": "sleep",
+   "target": "longcovid",
+   "papers": 74,
+   "lift": 1.73
+  },
+  {
+   "source": "sleep",
+   "target": "ebv",
+   "papers": 11,
+   "lift": 0.75
+  },
+  {
+   "source": "sleep",
+   "target": "hhv6",
+   "papers": 3,
+   "lift": 0.44
+  },
+  {
+   "source": "sleep",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "sleep",
+   "target": "fibromyalgia",
+   "papers": 115,
+   "lift": 1.57
+  },
+  {
+   "source": "sleep",
+   "target": "ibs",
+   "papers": 31,
+   "lift": 1.41
+  },
+  {
+   "source": "sleep",
+   "target": "cbt",
+   "papers": 28,
+   "lift": 1.21
+  },
+  {
+   "source": "sleep",
+   "target": "exercise",
+   "papers": 10,
+   "lift": 0.85
+  },
+  {
+   "source": "sleep",
+   "target": "pacing",
+   "papers": 10,
+   "lift": 1.62
+  },
+  {
+   "source": "sleep",
+   "target": "rituximab",
+   "papers": 2,
+   "lift": 1.19
+  },
+  {
+   "source": "pain",
+   "target": "orthostatic",
+   "papers": 69,
+   "lift": 1.44
+  },
+  {
+   "source": "pain",
+   "target": "depression",
+   "papers": 323,
+   "lift": 1.74
+  },
+  {
+   "source": "pain",
+   "target": "nk",
+   "papers": 10,
+   "lift": 0.39
+  },
+  {
+   "source": "pain",
+   "target": "mito",
+   "papers": 59,
+   "lift": 1.14
+  },
+  {
+   "source": "pain",
+   "target": "autoab",
+   "papers": 35,
+   "lift": 1.64
+  },
+  {
+   "source": "pain",
+   "target": "cytokines",
+   "papers": 56,
+   "lift": 0.91
+  },
+  {
+   "source": "pain",
+   "target": "gut",
+   "papers": 19,
+   "lift": 0.82
+  },
+  {
+   "source": "pain",
+   "target": "endothelium",
+   "papers": 9,
+   "lift": 0.67
+  },
+  {
+   "source": "pain",
+   "target": "cortisol",
+   "papers": 46,
+   "lift": 1
+  },
+  {
+   "source": "pain",
+   "target": "autonomic",
+   "papers": 142,
+   "lift": 1.61
+  },
+  {
+   "source": "pain",
+   "target": "oxidative",
+   "papers": 37,
+   "lift": 1.14
+  },
+  {
+   "source": "pain",
+   "target": "metabolomics",
+   "papers": 20,
+   "lift": 0.72
+  },
+  {
+   "source": "pain",
+   "target": "longcovid",
+   "papers": 140,
+   "lift": 1.22
+  },
+  {
+   "source": "pain",
+   "target": "ebv",
+   "papers": 32,
+   "lift": 0.82
+  },
+  {
+   "source": "pain",
+   "target": "hhv6",
+   "papers": 5,
+   "lift": 0.27
+  },
+  {
+   "source": "pain",
+   "target": "enterovirus",
+   "papers": 6,
+   "lift": 0.72
+  },
+  {
+   "source": "pain",
+   "target": "fibromyalgia",
+   "papers": 594,
+   "lift": 3.03
+  },
+  {
+   "source": "pain",
+   "target": "ibs",
+   "papers": 183,
+   "lift": 3.11
+  },
+  {
+   "source": "pain",
+   "target": "cbt",
+   "papers": 62,
+   "lift": 1
+  },
+  {
+   "source": "pain",
+   "target": "exercise",
+   "papers": 26,
+   "lift": 0.83
+  },
+  {
+   "source": "pain",
+   "target": "pacing",
+   "papers": 28,
+   "lift": 1.69
+  },
+  {
+   "source": "pain",
+   "target": "rituximab",
+   "papers": 2,
+   "lift": 0.44
+  },
+  {
+   "source": "orthostatic",
+   "target": "depression",
+   "papers": 16,
+   "lift": 0.39
+  },
+  {
+   "source": "orthostatic",
+   "target": "nk",
+   "papers": 3,
+   "lift": 0.53
+  },
+  {
+   "source": "orthostatic",
+   "target": "mito",
+   "papers": 16,
+   "lift": 1.4
+  },
+  {
+   "source": "orthostatic",
+   "target": "autoab",
+   "papers": 11,
+   "lift": 2.32
+  },
+  {
+   "source": "orthostatic",
+   "target": "cytokines",
+   "papers": 9,
+   "lift": 0.66
+  },
+  {
+   "source": "orthostatic",
+   "target": "gut",
+   "papers": 10,
+   "lift": 1.94
+  },
+  {
+   "source": "orthostatic",
+   "target": "endothelium",
+   "papers": 16,
+   "lift": 5.34
+  },
+  {
+   "source": "orthostatic",
+   "target": "cortisol",
+   "papers": 4,
+   "lift": 0.39
+  },
+  {
+   "source": "orthostatic",
+   "target": "autonomic",
+   "papers": 100,
+   "lift": 5.12
+  },
+  {
+   "source": "orthostatic",
+   "target": "oxidative",
+   "papers": 11,
+   "lift": 1.52
+  },
+  {
+   "source": "orthostatic",
+   "target": "metabolomics",
+   "papers": 11,
+   "lift": 1.78
+  },
+  {
+   "source": "orthostatic",
+   "target": "longcovid",
+   "papers": 79,
+   "lift": 3.1
+  },
+  {
+   "source": "orthostatic",
+   "target": "ebv",
+   "papers": 9,
+   "lift": 1.04
+  },
+  {
+   "source": "orthostatic",
+   "target": "hhv6",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "orthostatic",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "orthostatic",
+   "target": "fibromyalgia",
+   "papers": 29,
+   "lift": 0.67
+  },
+  {
+   "source": "orthostatic",
+   "target": "ibs",
+   "papers": 12,
+   "lift": 0.92
+  },
+  {
+   "source": "orthostatic",
+   "target": "cbt",
+   "papers": 2,
+   "lift": 0.14
+  },
+  {
+   "source": "orthostatic",
+   "target": "exercise",
+   "papers": 2,
+   "lift": 0.29
+  },
+  {
+   "source": "orthostatic",
+   "target": "pacing",
+   "papers": 8,
+   "lift": 2.17
+  },
+  {
+   "source": "orthostatic",
+   "target": "rituximab",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "depression",
+   "target": "nk",
+   "papers": 16,
+   "lift": 0.72
+  },
+  {
+   "source": "depression",
+   "target": "mito",
+   "papers": 23,
+   "lift": 0.52
+  },
+  {
+   "source": "depression",
+   "target": "autoab",
+   "papers": 13,
+   "lift": 0.71
+  },
+  {
+   "source": "depression",
+   "target": "cytokines",
+   "papers": 56,
+   "lift": 1.06
+  },
+  {
+   "source": "depression",
+   "target": "gut",
+   "papers": 6,
+   "lift": 0.3
+  },
+  {
+   "source": "depression",
+   "target": "endothelium",
+   "papers": 2,
+   "lift": 0.17
+  },
+  {
+   "source": "depression",
+   "target": "cortisol",
+   "papers": 75,
+   "lift": 1.9
+  },
+  {
+   "source": "depression",
+   "target": "autonomic",
+   "papers": 85,
+   "lift": 1.12
+  },
+  {
+   "source": "depression",
+   "target": "oxidative",
+   "papers": 19,
+   "lift": 0.68
+  },
+  {
+   "source": "depression",
+   "target": "metabolomics",
+   "papers": 21,
+   "lift": 0.88
+  },
+  {
+   "source": "depression",
+   "target": "longcovid",
+   "papers": 74,
+   "lift": 0.75
+  },
+  {
+   "source": "depression",
+   "target": "ebv",
+   "papers": 28,
+   "lift": 0.83
+  },
+  {
+   "source": "depression",
+   "target": "hhv6",
+   "papers": 11,
+   "lift": 0.7
+  },
+  {
+   "source": "depression",
+   "target": "enterovirus",
+   "papers": 4,
+   "lift": 0.56
+  },
+  {
+   "source": "depression",
+   "target": "fibromyalgia",
+   "papers": 293,
+   "lift": 1.74
+  },
+  {
+   "source": "depression",
+   "target": "ibs",
+   "papers": 127,
+   "lift": 2.51
+  },
+  {
+   "source": "depression",
+   "target": "cbt",
+   "papers": 71,
+   "lift": 1.33
+  },
+  {
+   "source": "depression",
+   "target": "exercise",
+   "papers": 22,
+   "lift": 0.81
+  },
+  {
+   "source": "depression",
+   "target": "pacing",
+   "papers": 15,
+   "lift": 1.05
+  },
+  {
+   "source": "depression",
+   "target": "rituximab",
+   "papers": 1,
+   "lift": 0.26
+  },
+  {
+   "source": "nk",
+   "target": "mito",
+   "papers": 9,
+   "lift": 1.47
+  },
+  {
+   "source": "nk",
+   "target": "autoab",
+   "papers": 11,
+   "lift": 4.32
+  },
+  {
+   "source": "nk",
+   "target": "cytokines",
+   "papers": 43,
+   "lift": 5.91
+  },
+  {
+   "source": "nk",
+   "target": "gut",
+   "papers": 3,
+   "lift": 1.09
+  },
+  {
+   "source": "nk",
+   "target": "endothelium",
+   "papers": 3,
+   "lift": 1.87
+  },
+  {
+   "source": "nk",
+   "target": "cortisol",
+   "papers": 8,
+   "lift": 1.47
+  },
+  {
+   "source": "nk",
+   "target": "autonomic",
+   "papers": 8,
+   "lift": 0.76
+  },
+  {
+   "source": "nk",
+   "target": "oxidative",
+   "papers": 5,
+   "lift": 1.29
+  },
+  {
+   "source": "nk",
+   "target": "metabolomics",
+   "papers": 3,
+   "lift": 0.9
+  },
+  {
+   "source": "nk",
+   "target": "longcovid",
+   "papers": 8,
+   "lift": 0.59
+  },
+  {
+   "source": "nk",
+   "target": "ebv",
+   "papers": 13,
+   "lift": 2.8
+  },
+  {
+   "source": "nk",
+   "target": "hhv6",
+   "papers": 8,
+   "lift": 3.68
+  },
+  {
+   "source": "nk",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "nk",
+   "target": "fibromyalgia",
+   "papers": 5,
+   "lift": 0.21
+  },
+  {
+   "source": "nk",
+   "target": "ibs",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "nk",
+   "target": "cbt",
+   "papers": 1,
+   "lift": 0.14
+  },
+  {
+   "source": "nk",
+   "target": "exercise",
+   "papers": 2,
+   "lift": 0.53
+  },
+  {
+   "source": "nk",
+   "target": "pacing",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "nk",
+   "target": "rituximab",
+   "papers": 4,
+   "lift": 7.48
+  },
+  {
+   "source": "mito",
+   "target": "autoab",
+   "papers": 8,
+   "lift": 1.57
+  },
+  {
+   "source": "mito",
+   "target": "cytokines",
+   "papers": 33,
+   "lift": 2.26
+  },
+  {
+   "source": "mito",
+   "target": "gut",
+   "papers": 27,
+   "lift": 4.87
+  },
+  {
+   "source": "mito",
+   "target": "endothelium",
+   "papers": 15,
+   "lift": 4.66
+  },
+  {
+   "source": "mito",
+   "target": "cortisol",
+   "papers": 8,
+   "lift": 0.73
+  },
+  {
+   "source": "mito",
+   "target": "autonomic",
+   "papers": 41,
+   "lift": 1.95
+  },
+  {
+   "source": "mito",
+   "target": "oxidative",
+   "papers": 64,
+   "lift": 8.24
+  },
+  {
+   "source": "mito",
+   "target": "metabolomics",
+   "papers": 26,
+   "lift": 3.91
+  },
+  {
+   "source": "mito",
+   "target": "longcovid",
+   "papers": 67,
+   "lift": 2.45
+  },
+  {
+   "source": "mito",
+   "target": "ebv",
+   "papers": 7,
+   "lift": 0.75
+  },
+  {
+   "source": "mito",
+   "target": "hhv6",
+   "papers": 2,
+   "lift": 0.46
+  },
+  {
+   "source": "mito",
+   "target": "enterovirus",
+   "papers": 2,
+   "lift": 1
+  },
+  {
+   "source": "mito",
+   "target": "fibromyalgia",
+   "papers": 30,
+   "lift": 0.64
+  },
+  {
+   "source": "mito",
+   "target": "ibs",
+   "papers": 4,
+   "lift": 0.28
+  },
+  {
+   "source": "mito",
+   "target": "cbt",
+   "papers": 2,
+   "lift": 0.13
+  },
+  {
+   "source": "mito",
+   "target": "exercise",
+   "papers": 5,
+   "lift": 0.67
+  },
+  {
+   "source": "mito",
+   "target": "pacing",
+   "papers": 2,
+   "lift": 0.51
+  },
+  {
+   "source": "mito",
+   "target": "rituximab",
+   "papers": 1,
+   "lift": 0.93
+  },
+  {
+   "source": "autoab",
+   "target": "cytokines",
+   "papers": 22,
+   "lift": 3.64
+  },
+  {
+   "source": "autoab",
+   "target": "gut",
+   "papers": 3,
+   "lift": 1.31
+  },
+  {
+   "source": "autoab",
+   "target": "endothelium",
+   "papers": 8,
+   "lift": 6
+  },
+  {
+   "source": "autoab",
+   "target": "cortisol",
+   "papers": 3,
+   "lift": 0.66
+  },
+  {
+   "source": "autoab",
+   "target": "autonomic",
+   "papers": 34,
+   "lift": 3.91
+  },
+  {
+   "source": "autoab",
+   "target": "oxidative",
+   "papers": 2,
+   "lift": 0.62
+  },
+  {
+   "source": "autoab",
+   "target": "metabolomics",
+   "papers": 1,
+   "lift": 0.36
+  },
+  {
+   "source": "autoab",
+   "target": "longcovid",
+   "papers": 49,
+   "lift": 4.32
+  },
+  {
+   "source": "autoab",
+   "target": "ebv",
+   "papers": 10,
+   "lift": 2.59
+  },
+  {
+   "source": "autoab",
+   "target": "hhv6",
+   "papers": 5,
+   "lift": 2.77
+  },
+  {
+   "source": "autoab",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "autoab",
+   "target": "fibromyalgia",
+   "papers": 25,
+   "lift": 1.29
+  },
+  {
+   "source": "autoab",
+   "target": "ibs",
+   "papers": 2,
+   "lift": 0.34
+  },
+  {
+   "source": "autoab",
+   "target": "cbt",
+   "papers": 1,
+   "lift": 0.16
+  },
+  {
+   "source": "autoab",
+   "target": "exercise",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "autoab",
+   "target": "pacing",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "autoab",
+   "target": "rituximab",
+   "papers": 6,
+   "lift": 13.5
+  },
+  {
+   "source": "cytokines",
+   "target": "gut",
+   "papers": 7,
+   "lift": 1.06
+  },
+  {
+   "source": "cytokines",
+   "target": "endothelium",
+   "papers": 10,
+   "lift": 2.62
+  },
+  {
+   "source": "cytokines",
+   "target": "cortisol",
+   "papers": 37,
+   "lift": 2.85
+  },
+  {
+   "source": "cytokines",
+   "target": "autonomic",
+   "papers": 36,
+   "lift": 1.45
+  },
+  {
+   "source": "cytokines",
+   "target": "oxidative",
+   "papers": 25,
+   "lift": 2.71
+  },
+  {
+   "source": "cytokines",
+   "target": "metabolomics",
+   "papers": 12,
+   "lift": 1.52
+  },
+  {
+   "source": "cytokines",
+   "target": "longcovid",
+   "papers": 44,
+   "lift": 1.35
+  },
+  {
+   "source": "cytokines",
+   "target": "ebv",
+   "papers": 12,
+   "lift": 1.09
+  },
+  {
+   "source": "cytokines",
+   "target": "hhv6",
+   "papers": 8,
+   "lift": 1.55
+  },
+  {
+   "source": "cytokines",
+   "target": "enterovirus",
+   "papers": 3,
+   "lift": 1.27
+  },
+  {
+   "source": "cytokines",
+   "target": "fibromyalgia",
+   "papers": 31,
+   "lift": 0.56
+  },
+  {
+   "source": "cytokines",
+   "target": "ibs",
+   "papers": 8,
+   "lift": 0.48
+  },
+  {
+   "source": "cytokines",
+   "target": "cbt",
+   "papers": 5,
+   "lift": 0.28
+  },
+  {
+   "source": "cytokines",
+   "target": "exercise",
+   "papers": 5,
+   "lift": 0.56
+  },
+  {
+   "source": "cytokines",
+   "target": "pacing",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "cytokines",
+   "target": "rituximab",
+   "papers": 4,
+   "lift": 3.15
+  },
+  {
+   "source": "gut",
+   "target": "endothelium",
+   "papers": 5,
+   "lift": 3.45
+  },
+  {
+   "source": "gut",
+   "target": "cortisol",
+   "papers": 7,
+   "lift": 1.42
+  },
+  {
+   "source": "gut",
+   "target": "autonomic",
+   "papers": 17,
+   "lift": 1.8
+  },
+  {
+   "source": "gut",
+   "target": "oxidative",
+   "papers": 15,
+   "lift": 4.29
+  },
+  {
+   "source": "gut",
+   "target": "metabolomics",
+   "papers": 40,
+   "lift": 13.34
+  },
+  {
+   "source": "gut",
+   "target": "longcovid",
+   "papers": 32,
+   "lift": 2.59
+  },
+  {
+   "source": "gut",
+   "target": "ebv",
+   "papers": 4,
+   "lift": 0.95
+  },
+  {
+   "source": "gut",
+   "target": "hhv6",
+   "papers": 1,
+   "lift": 0.51
+  },
+  {
+   "source": "gut",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "gut",
+   "target": "fibromyalgia",
+   "papers": 14,
+   "lift": 0.67
+  },
+  {
+   "source": "gut",
+   "target": "ibs",
+   "papers": 22,
+   "lift": 3.48
+  },
+  {
+   "source": "gut",
+   "target": "cbt",
+   "papers": 4,
+   "lift": 0.6
+  },
+  {
+   "source": "gut",
+   "target": "exercise",
+   "papers": 1,
+   "lift": 0.3
+  },
+  {
+   "source": "gut",
+   "target": "pacing",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "gut",
+   "target": "rituximab",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "endothelium",
+   "target": "cortisol",
+   "papers": 1,
+   "lift": 0.35
+  },
+  {
+   "source": "endothelium",
+   "target": "autonomic",
+   "papers": 19,
+   "lift": 3.46
+  },
+  {
+   "source": "endothelium",
+   "target": "oxidative",
+   "papers": 8,
+   "lift": 3.94
+  },
+  {
+   "source": "endothelium",
+   "target": "metabolomics",
+   "papers": 2,
+   "lift": 1.15
+  },
+  {
+   "source": "endothelium",
+   "target": "longcovid",
+   "papers": 48,
+   "lift": 6.71
+  },
+  {
+   "source": "endothelium",
+   "target": "ebv",
+   "papers": 4,
+   "lift": 1.64
+  },
+  {
+   "source": "endothelium",
+   "target": "hhv6",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "endothelium",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "endothelium",
+   "target": "fibromyalgia",
+   "papers": 10,
+   "lift": 0.82
+  },
+  {
+   "source": "endothelium",
+   "target": "ibs",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "endothelium",
+   "target": "cbt",
+   "papers": 1,
+   "lift": 0.26
+  },
+  {
+   "source": "endothelium",
+   "target": "exercise",
+   "papers": 1,
+   "lift": 0.51
+  },
+  {
+   "source": "endothelium",
+   "target": "pacing",
+   "papers": 1,
+   "lift": 0.97
+  },
+  {
+   "source": "endothelium",
+   "target": "rituximab",
+   "papers": 1,
+   "lift": 3.57
+  },
+  {
+   "source": "cortisol",
+   "target": "autonomic",
+   "papers": 32,
+   "lift": 1.71
+  },
+  {
+   "source": "cortisol",
+   "target": "oxidative",
+   "papers": 12,
+   "lift": 1.74
+  },
+  {
+   "source": "cortisol",
+   "target": "metabolomics",
+   "papers": 10,
+   "lift": 1.69
+  },
+  {
+   "source": "cortisol",
+   "target": "longcovid",
+   "papers": 11,
+   "lift": 0.45
+  },
+  {
+   "source": "cortisol",
+   "target": "ebv",
+   "papers": 7,
+   "lift": 0.85
+  },
+  {
+   "source": "cortisol",
+   "target": "hhv6",
+   "papers": 1,
+   "lift": 0.26
+  },
+  {
+   "source": "cortisol",
+   "target": "enterovirus",
+   "papers": 3,
+   "lift": 1.69
+  },
+  {
+   "source": "cortisol",
+   "target": "fibromyalgia",
+   "papers": 42,
+   "lift": 1.01
+  },
+  {
+   "source": "cortisol",
+   "target": "ibs",
+   "papers": 11,
+   "lift": 0.88
+  },
+  {
+   "source": "cortisol",
+   "target": "cbt",
+   "papers": 11,
+   "lift": 0.83
+  },
+  {
+   "source": "cortisol",
+   "target": "exercise",
+   "papers": 3,
+   "lift": 0.45
+  },
+  {
+   "source": "cortisol",
+   "target": "pacing",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "cortisol",
+   "target": "rituximab",
+   "papers": 1,
+   "lift": 1.05
+  },
+  {
+   "source": "autonomic",
+   "target": "oxidative",
+   "papers": 22,
+   "lift": 1.66
+  },
+  {
+   "source": "autonomic",
+   "target": "metabolomics",
+   "papers": 5,
+   "lift": 0.44
+  },
+  {
+   "source": "autonomic",
+   "target": "longcovid",
+   "papers": 129,
+   "lift": 2.76
+  },
+  {
+   "source": "autonomic",
+   "target": "ebv",
+   "papers": 18,
+   "lift": 1.13
+  },
+  {
+   "source": "autonomic",
+   "target": "hhv6",
+   "papers": 1,
+   "lift": 0.13
+  },
+  {
+   "source": "autonomic",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "autonomic",
+   "target": "fibromyalgia",
+   "papers": 87,
+   "lift": 1.09
+  },
+  {
+   "source": "autonomic",
+   "target": "ibs",
+   "papers": 35,
+   "lift": 1.46
+  },
+  {
+   "source": "autonomic",
+   "target": "cbt",
+   "papers": 10,
+   "lift": 0.4
+  },
+  {
+   "source": "autonomic",
+   "target": "exercise",
+   "papers": 7,
+   "lift": 0.55
+  },
+  {
+   "source": "autonomic",
+   "target": "pacing",
+   "papers": 7,
+   "lift": 1.04
+  },
+  {
+   "source": "autonomic",
+   "target": "rituximab",
+   "papers": 2,
+   "lift": 1.09
+  },
+  {
+   "source": "oxidative",
+   "target": "metabolomics",
+   "papers": 17,
+   "lift": 4.05
+  },
+  {
+   "source": "oxidative",
+   "target": "longcovid",
+   "papers": 31,
+   "lift": 1.79
+  },
+  {
+   "source": "oxidative",
+   "target": "ebv",
+   "papers": 3,
+   "lift": 0.51
+  },
+  {
+   "source": "oxidative",
+   "target": "hhv6",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "oxidative",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "oxidative",
+   "target": "fibromyalgia",
+   "papers": 17,
+   "lift": 0.58
+  },
+  {
+   "source": "oxidative",
+   "target": "ibs",
+   "papers": 3,
+   "lift": 0.34
+  },
+  {
+   "source": "oxidative",
+   "target": "cbt",
+   "papers": 2,
+   "lift": 0.21
+  },
+  {
+   "source": "oxidative",
+   "target": "exercise",
+   "papers": 3,
+   "lift": 0.63
+  },
+  {
+   "source": "oxidative",
+   "target": "pacing",
+   "papers": 2,
+   "lift": 0.8
+  },
+  {
+   "source": "oxidative",
+   "target": "rituximab",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "metabolomics",
+   "target": "longcovid",
+   "papers": 19,
+   "lift": 1.28
+  },
+  {
+   "source": "metabolomics",
+   "target": "ebv",
+   "papers": 2,
+   "lift": 0.4
+  },
+  {
+   "source": "metabolomics",
+   "target": "hhv6",
+   "papers": 1,
+   "lift": 0.42
+  },
+  {
+   "source": "metabolomics",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "metabolomics",
+   "target": "fibromyalgia",
+   "papers": 14,
+   "lift": 0.55
+  },
+  {
+   "source": "metabolomics",
+   "target": "ibs",
+   "papers": 10,
+   "lift": 1.32
+  },
+  {
+   "source": "metabolomics",
+   "target": "cbt",
+   "papers": 1,
+   "lift": 0.12
+  },
+  {
+   "source": "metabolomics",
+   "target": "exercise",
+   "papers": 1,
+   "lift": 0.25
+  },
+  {
+   "source": "metabolomics",
+   "target": "pacing",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "metabolomics",
+   "target": "rituximab",
+   "papers": 1,
+   "lift": 1.73
+  },
+  {
+   "source": "longcovid",
+   "target": "ebv",
+   "papers": 30,
+   "lift": 1.45
+  },
+  {
+   "source": "longcovid",
+   "target": "hhv6",
+   "papers": 14,
+   "lift": 1.44
+  },
+  {
+   "source": "longcovid",
+   "target": "enterovirus",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "longcovid",
+   "target": "fibromyalgia",
+   "papers": 62,
+   "lift": 0.6
+  },
+  {
+   "source": "longcovid",
+   "target": "ibs",
+   "papers": 8,
+   "lift": 0.26
+  },
+  {
+   "source": "longcovid",
+   "target": "cbt",
+   "papers": 9,
+   "lift": 0.27
+  },
+  {
+   "source": "longcovid",
+   "target": "exercise",
+   "papers": 8,
+   "lift": 0.48
+  },
+  {
+   "source": "longcovid",
+   "target": "pacing",
+   "papers": 27,
+   "lift": 3.07
+  },
+  {
+   "source": "longcovid",
+   "target": "rituximab",
+   "papers": 3,
+   "lift": 1.26
+  },
+  {
+   "source": "ebv",
+   "target": "hhv6",
+   "papers": 50,
+   "lift": 15.14
+  },
+  {
+   "source": "ebv",
+   "target": "enterovirus",
+   "papers": 9,
+   "lift": 5.96
+  },
+  {
+   "source": "ebv",
+   "target": "fibromyalgia",
+   "papers": 10,
+   "lift": 0.28
+  },
+  {
+   "source": "ebv",
+   "target": "ibs",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "ebv",
+   "target": "cbt",
+   "papers": 2,
+   "lift": 0.18
+  },
+  {
+   "source": "ebv",
+   "target": "exercise",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "ebv",
+   "target": "pacing",
+   "papers": 1,
+   "lift": 0.33
+  },
+  {
+   "source": "ebv",
+   "target": "rituximab",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "hhv6",
+   "target": "enterovirus",
+   "papers": 6,
+   "lift": 8.48
+  },
+  {
+   "source": "hhv6",
+   "target": "fibromyalgia",
+   "papers": 3,
+   "lift": 0.18
+  },
+  {
+   "source": "hhv6",
+   "target": "ibs",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "hhv6",
+   "target": "cbt",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "hhv6",
+   "target": "exercise",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "hhv6",
+   "target": "pacing",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "hhv6",
+   "target": "rituximab",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "enterovirus",
+   "target": "fibromyalgia",
+   "papers": 2,
+   "lift": 0.26
+  },
+  {
+   "source": "enterovirus",
+   "target": "ibs",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "enterovirus",
+   "target": "cbt",
+   "papers": 1,
+   "lift": 0.42
+  },
+  {
+   "source": "enterovirus",
+   "target": "exercise",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "enterovirus",
+   "target": "pacing",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "enterovirus",
+   "target": "rituximab",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "fibromyalgia",
+   "target": "ibs",
+   "papers": 278,
+   "lift": 5.22
+  },
+  {
+   "source": "fibromyalgia",
+   "target": "cbt",
+   "papers": 24,
+   "lift": 0.43
+  },
+  {
+   "source": "fibromyalgia",
+   "target": "exercise",
+   "papers": 9,
+   "lift": 0.32
+  },
+  {
+   "source": "fibromyalgia",
+   "target": "pacing",
+   "papers": 5,
+   "lift": 0.33
+  },
+  {
+   "source": "fibromyalgia",
+   "target": "rituximab",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "ibs",
+   "target": "cbt",
+   "papers": 18,
+   "lift": 1.06
+  },
+  {
+   "source": "ibs",
+   "target": "exercise",
+   "papers": 3,
+   "lift": 0.35
+  },
+  {
+   "source": "ibs",
+   "target": "pacing",
+   "papers": 1,
+   "lift": 0.22
+  },
+  {
+   "source": "ibs",
+   "target": "rituximab",
+   "papers": 1,
+   "lift": 0.82
+  },
+  {
+   "source": "cbt",
+   "target": "exercise",
+   "papers": 117,
+   "lift": 12.95
+  },
+  {
+   "source": "cbt",
+   "target": "pacing",
+   "papers": 38,
+   "lift": 7.98
+  },
+  {
+   "source": "cbt",
+   "target": "rituximab",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "exercise",
+   "target": "pacing",
+   "papers": 30,
+   "lift": 12.44
+  },
+  {
+   "source": "exercise",
+   "target": "rituximab",
+   "papers": 0,
+   "lift": 0
+  },
+  {
+   "source": "pacing",
+   "target": "rituximab",
+   "papers": 1,
+   "lift": 2.9
+  }
+ ]
+}

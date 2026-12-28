@@ -1,0 +1,24 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { formatDate, url } from '../utils';
+
+interface Props {
+  posts: CollectionEntry<'blog'>[];
+  headingLevel?: 2 | 3;
+}
+const { posts, headingLevel = 3 } = Astro.props;
+const Heading = `h${headingLevel}` as 'h2' | 'h3';
+---
+<ul class="rows">
+  {posts.map((p) => (
+    <li>
+      <a class="group grid gap-x-8 gap-y-1 py-5 sm:grid-cols-[minmax(0,1fr)_11rem]" href={url(`blog/${p.id}/`)}>
+        <span>
+          <Heading class="text-lg leading-7 font-medium text-ink transition-colors group-hover:text-accent">{p.data.title}</Heading>
+          <span class="mt-1 block">{p.data.description}</span>
+        </span>
+        <time class="meta sm:pt-1" datetime={p.data.date.toISOString()}>{formatDate(p.data.date)}</time>
+      </a>
+    </li>
+  ))}
+</ul>

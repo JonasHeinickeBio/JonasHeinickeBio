@@ -2,7 +2,7 @@ export const SITE = {
   title: 'Jonas Heinicke',
   description:
     'PhD researcher in computational biology at HZI Braunschweig. ME/CFS patient data, scientific literature mining, knowledge graphs and open-source research software.',
-  role: 'PhD Researcher · Computational Biology',
+  role: 'PhD researcher in computational biology',
   affiliation: 'Helmholtz Centre for Infection Research (HZI)',
   location: 'Braunschweig, Germany',
 };
@@ -33,7 +33,7 @@ export const RESEARCH = [
     text: 'Automated search, retrieval and extraction from the scientific literature via Europe PMC.',
   },
   {
-    title: 'Knowledge graphs & ontologies',
+    title: 'Knowledge graphs and ontologies',
     text: 'Turning publications into queryable knowledge, and mapping terms across ontologies such as MONDO, HP and NCIT.',
   },
   {
@@ -87,33 +87,37 @@ export const CV = {
   ],
   experience: [
     {
-      title: 'PyEuropePMC — lead developer',
-      period: '2025 – present',
+      title: 'PyEuropePMC',
+      org: 'Lead developer',
+      period: 'Since 2025',
       points: [
         'Published on PyPI with a documentation site',
         'Search, full-text retrieval, XML parsing and RDF export for Europe PMC',
-        'MCP server with 42 tools for AI agents',
+        'MCP server with 48 tools for AI agents',
       ],
     },
     {
-      title: 'Biomedical Knowledge Lookup — lead developer',
-      period: '2025 – present',
+      title: 'Biomedical Knowledge Lookup',
+      org: 'Lead developer',
+      period: 'Since 2025',
       points: [
         'One API, CLI and MCP server over 106 biomedical sources',
         'Merged, deduplicated and cross-referenced results for knowledge graphs',
       ],
     },
     {
-      title: 'Ontology Mapper — lead developer',
-      period: '2025 – present',
+      title: 'Ontology Mapper',
+      org: 'Lead developer',
+      period: 'Since 2025',
       points: [
         'CLI and GUI for 24+ biomedical ontologies via BioPortal and OLS',
         'Turtle, JSON-LD, RDF/XML and SSSOM input and output',
       ],
     },
     {
-      title: 'HeLLMholtz — lead developer',
-      period: '2025 – present',
+      title: 'HeLLMholtz',
+      org: 'Lead developer',
+      period: 'Since 2025',
       points: [
         'LLM access, benchmarking and LLM-as-a-judge evaluation, with Helmholtz Blablador support',
         'Published on PyPI',

@@ -1,0 +1,17 @@
+---
+import { url } from '../utils';
+
+interface Props {
+  id: string;
+  title: string;
+  link?: { label: string; href: string };
+}
+const { id, title, link } = Astro.props;
+---
+<section class="mt-20 grid gap-x-12 gap-y-6 sm:mt-24 lg:grid-cols-[13rem_minmax(0,1fr)]" aria-labelledby={id}>
+  <div class="flex items-baseline justify-between gap-4 lg:flex-col lg:justify-start lg:gap-2">
+    <h2 id={id} class="text-xl leading-7 font-medium text-ink">{title}</h2>
+    {link && <a class="link shrink-0 text-sm" href={url(link.href)}>{link.label}</a>}
+  </div>
+  <div class="min-w-0"><slot /></div>
+</section>

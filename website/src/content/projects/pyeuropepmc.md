@@ -17,4 +17,4 @@ My flagship project for working with scientific literature. It is on PyPI, suppo
 - Open-access full-text download and XML parsing into typed sections
 - RDF and knowledge graph export, plus BibTeX, RIS, CSL-JSON and CSV export
 - Citation and reference graph walking, text-mined entity annotations, ClinicalTrials.gov search
-- An MCP server (`pyeuropepmc-mcp`) with 42 tools, so AI agents can search and read the literature directly
+- An MCP server (`pyeuropepmc-mcp`) with 48 tools, so AI agents can search and read the literature directly

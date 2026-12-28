@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHeader from '../components/PageHeader.astro';
-import { url } from '../utils';
+import Section from '../components/Section.astro';
+import Term from '../components/Term.astro';
 
 const problems = [
   {
@@ -44,107 +45,87 @@ const approach = [
   },
   {
     title: 'Subtypes and decision support',
-    text: 'Graph embeddings and clustering look for subgroups and patterns that single questionnaire scores miss, and the criteria checks feed a decision-support layer. The goal is a tool that clinicians can verify, not a black box.',
+    text: 'Graph embeddings and clustering look for subgroups and patterns that single questionnaire scores miss, and the criteria checks feed a decision-support layer. The goal is a tool whose reasoning clinicians can check.',
   },
 ];
 
 const tools = [
-  { name: 'PyEuropePMC', text: 'Search and retrieve literature from Europe PMC' },
-  { name: 'Biomedical Knowledge Lookup', text: 'One query across 106 biomedical sources' },
-  { name: 'Ontology Mapper', text: 'Map and enrich terms with BioPortal and OLS' },
-  { name: 'HeLLMholtz', text: 'Benchmark and evaluate LLMs' },
+  { name: 'PyEuropePMC', href: 'https://github.com/JonasHeinickeBio/pyEuropePMC', text: 'Search and retrieve literature from Europe PMC' },
+  { name: 'Biomedical Knowledge Lookup', href: 'https://github.com/JonasHeinickeBio/biomedical-knowledge-lookup', text: 'One query across 106 biomedical sources' },
+  { name: 'Ontology Mapper', href: 'https://github.com/JonasHeinickeBio/ontology-mapper', text: 'Map and enrich terms with BioPortal and OLS' },
+  { name: 'HeLLMholtz', href: 'https://github.com/JonasHeinickeBio/HeLLMholtz', text: 'Benchmark and evaluate LLMs' },
 ];
 ---
 <Base title="Research" description="Computational research on ME/CFS: knowledge graphs, literature mining and decision support from clinical data.">
-  <PageHeader
-    eyebrow="Research"
-    title="Making ME/CFS data and literature computable"
-    lead="I'm a PhD researcher at the Helmholtz Centre for Infection Research. I turn fragmented clinical records and the scientific literature into structured, explainable knowledge that can support diagnosis and patient stratification in ME/CFS and post-infectious syndromes."
-  />
+  <PageHeader title="Making ME/CFS data and literature computable">
+    I turn fragmented clinical records and the scientific literature into structured, explainable knowledge that can
+    support diagnosis and patient stratification in <Term id="MONDO:0005404">ME/CFS</Term>, <Term id="MONDO:0100233">long COVID</Term> and
+    other post-infectious syndromes.
+  </PageHeader>
 
-  <section class="section !mt-14" aria-labelledby="problem">
-    <p class="eyebrow">01 · The problem</p>
-    <h2 id="problem" class="section-title mt-2">Why this is hard</h2>
-    <div class="mt-8 grid gap-4 md:grid-cols-3">
+  <Section id="problem" title="Why this is hard">
+    <dl class="rows">
       {problems.map((p) => (
-        <div class="card">
-          <h3 class="font-semibold text-slate-900 dark:text-white">{p.title}</h3>
-          <p class="mt-2 text-sm leading-relaxed">{p.text}</p>
+        <div class="grid gap-x-8 gap-y-1 py-5 sm:grid-cols-[15rem_minmax(0,1fr)]">
+          <dt class="font-medium text-ink">{p.title}</dt>
+          <dd class="max-w-xl leading-relaxed">{p.text}</dd>
         </div>
       ))}
-    </div>
-  </section>
+    </dl>
+  </Section>
 
-  <section class="section" aria-labelledby="projects">
-    <p class="eyebrow">02 · Projects</p>
-    <h2 id="projects" class="section-title mt-2">Where I work on it</h2>
-    <div class="mt-8 grid gap-4 md:grid-cols-2">
+  <Section id="projects" title="Where I work on it">
+    <div class="grid gap-x-12 gap-y-10 md:grid-cols-2">
       {projects.map((p) => (
-        <article class="card flex flex-col">
-          <p class="eyebrow">{p.name}</p>
-          <h3 class="mt-2 text-lg font-semibold text-slate-900 dark:text-white">{p.tagline}</h3>
-          <p class="mt-3 flex-1 text-sm leading-relaxed">{p.text}</p>
-          <p class="mt-4 border-t border-slate-200 pt-4 text-xs text-slate-500 dark:text-slate-400 dark:border-slate-800">
-            <span class="font-medium">Partners:</span> {p.partners}
-          </p>
+        <article>
+          <h3 class="text-2xl font-medium text-ink">{p.name}</h3>
+          <p class="mt-1 text-ink">{p.tagline}</p>
+          <p class="mt-4 leading-relaxed">{p.text}</p>
+          <p class="mt-4 text-sm leading-relaxed text-ink-3">With {p.partners}</p>
         </article>
       ))}
     </div>
-    <p class="mt-4 max-w-3xl text-sm">
+    <p class="mt-10 max-w-2xl leading-relaxed text-ink">
       My focus in both is the data side: the knowledge graphs, the literature mining and the mapping to ontologies.
     </p>
-  </section>
+  </Section>
 
-  <section class="section" aria-labelledby="approach">
-    <p class="eyebrow">03 · Approach</p>
-    <h2 id="approach" class="section-title mt-2">How I do it</h2>
-    <ol class="mt-8 space-y-4">
-      {approach.map((a, i) => (
-        <li class="card flex gap-5">
-          <span class="font-mono text-sm text-accent-700 dark:text-accent-400">{String(i + 1).padStart(2, '0')}</span>
-          <div>
-            <h3 class="font-semibold text-slate-900 dark:text-white">{a.title}</h3>
-            <p class="mt-2 text-sm leading-relaxed">{a.text}</p>
-          </div>
+  <Section id="approach" title="How I do it">
+    <ol class="space-y-8">
+      {approach.map((a) => (
+        <li class="max-w-2xl">
+          <h3 class="text-lg font-medium text-ink">{a.title}</h3>
+          <p class="mt-2 leading-relaxed">{a.text}</p>
         </li>
       ))}
     </ol>
-  </section>
+  </Section>
 
-  <section class="section" aria-labelledby="tools">
-    <p class="eyebrow">04 · Tools</p>
-    <h2 id="tools" class="section-title mt-2">Software behind the research</h2>
-    <p class="mt-3 max-w-3xl">The open-source tools I write for this work are available to anyone.</p>
-    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+  <Section id="tools" title="Software behind it" link={{ label: 'All projects', href: 'projects/' }}>
+    <ul class="rows">
       {tools.map((t) => (
-        <a class="card card-hover block" href={url('projects/')}>
-          <h3 class="font-semibold text-slate-900 dark:text-white">{t.name}</h3>
-          <p class="mt-2 text-sm">{t.text}</p>
-        </a>
+        <li class="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[15rem_minmax(0,1fr)]">
+          <a class="link justify-self-start font-medium" href={t.href}>{t.name}</a>
+          <span>{t.text}</span>
+        </li>
       ))}
-    </div>
-  </section>
+    </ul>
+  </Section>
 
-  <section class="section" aria-labelledby="posters">
-    <p class="eyebrow">05 · Posters</p>
-    <h2 id="posters" class="section-title mt-2">Presented work</h2>
-    <p class="mt-4 max-w-3xl">
-      <strong class="text-slate-900 dark:text-white">DETECT ME/CFS: Leveraging Knowledge Graphs and AI in ME/CFS and Long COVID Research for Subtype Discovery and Diagnosis.</strong>
-      Poster with colleagues from HZI, L3S Hannover and the Munich Chronic Fatigue Centre, presented at:
-    </p>
-    <ul class="prose-md mt-4 max-w-3xl">
+  <Section id="posters" title="Posters">
+    <h3 class="max-w-2xl text-lg font-medium text-pretty text-ink">
+      DETECT ME/CFS: Leveraging Knowledge Graphs and AI in ME/CFS and Long COVID Research for Subtype Discovery and Diagnosis
+    </h3>
+    <p class="mt-2 max-w-2xl leading-relaxed">With colleagues from HZI, L3S Hannover and the Munich Chronic Fatigue Centre, presented at:</p>
+    <ul class="mt-3 max-w-2xl leading-relaxed list-disc space-y-1 pl-5 marker:text-ink-3">
       <li>International ME/CFS Conference, Berlin (2026)</li>
       <li>
         Science and Technology Tour to the Netherlands (2026), a trip for PhD researchers from Germany and the
         Netherlands to startups and research institutions in Amsterdam, Eindhoven and Delft
       </li>
     </ul>
-  </section>
-
-  <aside class="mt-16 rounded-2xl border border-slate-200 bg-slate-50 p-5 text-sm dark:border-slate-800 dark:bg-slate-900/50">
-    <p>
-      <strong class="text-slate-900 dark:text-white">Work in progress.</strong>
-      These are research projects under development, not clinical tools. No patient-level data is published on this site.
+    <p class="mt-10 max-w-2xl text-sm leading-relaxed text-ink-3">
+      These are research projects under development and not clinical tools. No patient-level data is published on this site.
     </p>
-  </aside>
+  </Section>
 </Base>

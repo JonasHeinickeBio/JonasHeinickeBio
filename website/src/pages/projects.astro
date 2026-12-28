@@ -1,50 +1,54 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import FlagshipProject from '../components/FlagshipProject.astro';
 import PageHeader from '../components/PageHeader.astro';
-import ProjectCard from '../components/ProjectCard.astro';
+import ProjectRow from '../components/ProjectRow.astro';
 
-const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
-const [flagship, ...rest] = projects;
+const [flagship, ...rest] = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 const filters = [
   { id: 'all', label: 'All' },
   { id: 'research', label: 'Research tools' },
-  { id: 'ai', label: 'AI & LLMs' },
+  { id: 'ai', label: 'AI and LLMs' },
   { id: 'other', label: 'Other' },
 ];
 ---
 <Base title="Projects" description="Open-source computational biology and research software by Jonas Heinicke.">
-  <PageHeader eyebrow="Projects" title="Software for research" lead="Research tools, LLM tooling and a few side projects, mostly open source." />
+  <PageHeader title="Software for research">
+    Research tools, LLM tooling and a few side projects, mostly open source.
+  </PageHeader>
 
-  <div class="no-print mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter projects" id="filters" hidden>
-    {filters.map((f) => (
-      <button
-        type="button"
-        data-filter={f.id}
-        aria-pressed={f.id === 'all'}
-        class="rounded-full border border-slate-300 px-4 py-1.5 text-sm transition hover:border-accent-500 aria-pressed:border-accent-600 aria-pressed:bg-accent-700 aria-pressed:text-white dark:border-slate-700 dark:aria-pressed:bg-accent-500 dark:aria-pressed:text-slate-950"
-      >
-        {f.label}
-      </button>
-    ))}
-  </div>
+  <div class="mt-12 max-w-4xl">
+    <div class="no-print mb-6 flex flex-wrap gap-2" role="group" aria-label="Filter projects" id="filters" hidden>
+      {filters.map((f) => (
+        <button
+          type="button"
+          data-filter={f.id}
+          aria-pressed={f.id === 'all'}
+          class="h-9 cursor-pointer rounded-lg px-3 text-sm transition-colors hover:text-ink aria-pressed:bg-raised aria-pressed:font-medium aria-pressed:text-ink"
+        >
+          {f.label}
+        </button>
+      ))}
+    </div>
 
-  <div id="project-grid" class="mt-8 grid gap-4 md:grid-cols-2">
-    <ProjectCard project={flagship} large headingLevel={2} />
-    {rest.map((p) => <ProjectCard project={p} headingLevel={2} />)}
+    <div id="project-list" class="rows">
+      <FlagshipProject project={flagship} headingLevel={2} />
+      {rest.map((p) => <ProjectRow project={p} headingLevel={2} />)}
+    </div>
   </div>
 </Base>
 
 <script>
   const bar = document.getElementById('filters');
   const buttons = bar?.querySelectorAll<HTMLButtonElement>('[data-filter]') ?? [];
-  const cards = document.querySelectorAll<HTMLElement>('#project-grid [data-category]');
+  const rows = document.querySelectorAll<HTMLElement>('#project-list > [data-category]');
   bar?.removeAttribute('hidden');
   buttons.forEach((btn) =>
     btn.addEventListener('click', () => {
       const f = btn.dataset.filter;
       buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-      cards.forEach((c) => c.toggleAttribute('hidden', f !== 'all' && c.dataset.category !== f));
+      rows.forEach((r) => r.toggleAttribute('hidden', f !== 'all' && r.dataset.category !== f));
     }),
   );
 </script>

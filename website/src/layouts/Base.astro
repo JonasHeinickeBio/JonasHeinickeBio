@@ -43,7 +43,8 @@ const person = {
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={`${SITE.title}: ${SITE.role}`} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0f766e" />
+    <meta name="theme-color" content="#f7f9f9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101416" media="(prefers-color-scheme: dark)" />
     <script type="application/ld+json" set:html={JSON.stringify(person)} />
     <script is:inline>
       try {
@@ -55,9 +56,9 @@ const person = {
     </script>
   </head>
   <body class="min-h-screen">
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-slate-900">Skip to content</a>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-card focus:px-3 focus:py-2 focus:text-ink">Skip to content</a>
     <Header />
-    <main id="main" class="container-page pt-12 sm:pt-16">
+    <main id="main" class="container-page pt-12 sm:pt-20">
       <slot />
     </main>
     <Footer />
