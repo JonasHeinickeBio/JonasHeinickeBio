@@ -1,0 +1,125 @@
+---
+import { europePmcUrl, layoutMap, mapMeta, mapTable, type Group } from '../lib/map-layout';
+
+const views = [
+  { class: 'hidden sm:block', width: 660, height: 580, fontSize: 13, maxRadius: 34, small: false },
+  { class: 'sm:hidden', width: 350, height: 400, fontSize: 12.5, maxRadius: 25, small: true },
+].map((v) => ({ ...v, ...layoutMap(v) }));
+
+const groups: { id: Group; label: string }[] = [
+  { id: 'biology', label: 'Biology' },
+  { id: 'symptom', label: 'Symptoms' },
+  { id: 'condition', label: 'Infections and related conditions' },
+  { id: 'treatment', label: 'Treatments' },
+];
+const groupLabel = Object.fromEntries(groups.map((g) => [g.id, g.label]));
+const number = (n: number) => n.toLocaleString('en-GB');
+const month = mapMeta.date.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+const intro = `Topics in ${number(mapMeta.total)} papers on ME/CFS, joined where they share abstracts. Select one to read its papers.`;
+---
+<figure class="literature-map" data-literature-map>
+  {views.map((v) => (
+    <svg class:list={['w-full', v.class]} viewBox={`0 0 ${v.width} ${v.height}`} role="group" aria-label="Map of topics in the ME/CFS literature" font-size={v.fontSize}>
+      <g aria-hidden="true">
+        {v.links.map((l) => (
+          <line
+            data-link={`${l.source.id} ${l.target.id}`}
+            data-papers={l.papers}
+            x1={l.source.x.toFixed(1)} y1={l.source.y.toFixed(1)}
+            x2={l.target.x.toFixed(1)} y2={l.target.y.toFixed(1)}
+            stroke-width={Math.min(5, 0.8 + Math.sqrt(l.papers) / 6).toFixed(1)}
+          />
+        ))}
+      </g>
+      {v.nodes.map((n) => (
+        <a href={europePmcUrl(n.query)} data-node={n.id} data-group={n.group} data-label={n.label} data-papers={n.papers} aria-label={`${n.label}: ${number(n.papers)} papers on Europe PMC`}>
+          <circle class="hit" cx={n.x.toFixed(1)} cy={n.y.toFixed(1)} r={Math.max(n.r + 4, 18).toFixed(1)} />
+          <circle class="dot" cx={n.x.toFixed(1)} cy={n.y.toFixed(1)} r={n.r.toFixed(1)} />
+          <text x={n.x.toFixed(1)} y={(n.y + n.r + v.fontSize + 2).toFixed(1)} text-anchor="middle">{n.label}</text>
+        </a>
+      ))}
+    </svg>
+  ))}
+
+  <figcaption class="mt-4 text-sm leading-5">
+    <ul class="flex flex-wrap gap-x-4 gap-y-1 text-ink-2" aria-label="Topic groups">
+      {groups.map((g) => (
+        <li class:list={['items-center gap-2', views[1].nodes.some((n) => n.group === g.id) ? 'flex' : 'hidden sm:flex']}><span class="swatch" data-group={g.id} aria-hidden="true"></span>{g.label}</li>
+      ))}
+    </ul>
+    <p class="mt-2 min-h-10 text-ink-3" data-readout data-default={intro}>{intro}</p>
+    <details class="mt-1 text-ink-3">
+      <summary class="w-fit cursor-pointer transition-colors hover:text-ink">Data: Europe PMC, {month}. Show as table</summary>
+      <table class="mt-3 w-full text-left tabular-nums">
+        <thead class="text-ink"><tr><th class="py-1 font-medium">Topic</th><th class="py-1 font-medium">Group</th><th class="py-1 text-right font-medium">Papers</th></tr></thead>
+        <tbody class="divide-y divide-line">
+          {mapTable.map((n) => (
+            <tr><td class="py-1"><a class="hover:text-accent" href={europePmcUrl(n.query)}>{n.label}</a></td><td class="py-1">{groupLabel[n.group]}</td><td class="py-1 text-right">{number(n.papers)}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </details>
+  </figcaption>
+</figure>
+
+<style>
+  [data-group='biology'] { --group: var(--map-biology); }
+  [data-group='symptom'] { --group: var(--map-symptom); }
+  [data-group='condition'] { --group: var(--map-condition); }
+  [data-group='treatment'] { --group: var(--map-treatment); }
+
+  line { stroke: var(--ink); stroke-opacity: 0.14; transition: stroke-opacity 150ms, stroke 150ms; }
+  .hit { fill: transparent; }
+  .dot { fill: var(--group); stroke: var(--page); stroke-width: 2; }
+  text { fill: var(--ink); stroke: var(--page); stroke-width: 4; stroke-linejoin: round; paint-order: stroke; }
+  a { outline: none; transition: opacity 150ms; }
+  a:focus-visible .dot, a:hover .dot { stroke: var(--ink); }
+  a[data-group='treatment'] .dot { fill: var(--page); stroke: var(--group); }
+  a[data-group='treatment']:is(:hover, :focus-visible) .dot { stroke: var(--ink); }
+  .swatch { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--group); background: var(--group); }
+  .swatch[data-group='treatment'] { background: transparent; }
+
+  svg[data-active] a:not([data-on]) { opacity: 0.25; }
+  svg[data-active] line { stroke-opacity: 0.05; }
+  svg[data-active] line[data-on] { stroke: var(--accent); stroke-opacity: 0.7; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-literature-map]').forEach((figure) => {
+    const readout = figure.querySelector<HTMLElement>('[data-readout]')!;
+
+    figure.querySelectorAll('svg').forEach((svg) => {
+      const nodes = [...svg.querySelectorAll<SVGAElement>('[data-node]')];
+      const lines = [...svg.querySelectorAll<SVGLineElement>('[data-link]')];
+      const labelOf = new Map(nodes.map((n) => [n.dataset.node, n.dataset.label]));
+
+      const clear = () => {
+        svg.removeAttribute('data-active');
+        svg.querySelectorAll('[data-on]').forEach((el) => el.removeAttribute('data-on'));
+        readout.textContent = readout.dataset.default!;
+      };
+      const show = (node: SVGAElement) => {
+        clear();
+        const id = node.dataset.node!;
+        const linked = lines
+          .map((line) => ({ line, ends: line.dataset.link!.split(' '), papers: Number(line.dataset.papers) }))
+          .filter((l) => l.ends.includes(id))
+          .sort((a, b) => b.papers - a.papers);
+        const on = new Set([id, ...linked.flatMap((l) => l.ends)]);
+        svg.setAttribute('data-active', '');
+        nodes.forEach((n) => n.toggleAttribute('data-on', on.has(n.dataset.node!)));
+        linked.forEach((l) => l.line.setAttribute('data-on', ''));
+        const shared = linked.slice(0, 3).map((l) => `${labelOf.get(l.ends.find((e) => e !== id))} (${l.papers})`);
+        const total = Number(node.dataset.papers).toLocaleString('en-GB');
+        readout.textContent = `${node.dataset.label}: ${total} papers. Shares abstracts with ${shared.join(', ')}.`;
+      };
+
+      nodes.forEach((n) => {
+        n.addEventListener('pointerenter', () => show(n));
+        n.addEventListener('focus', () => show(n));
+        n.addEventListener('blur', clear);
+      });
+      svg.addEventListener('pointerleave', clear);
+    });
+  });
+</script>

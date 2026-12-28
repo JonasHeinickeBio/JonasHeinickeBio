@@ -1,0 +1,10 @@
+---
+// A term tagged with its ontology ID, the way a text-mining tool annotates it.
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+const iri = `http://purl.obolibrary.org/obo/${id.replace(':', '_')}`;
+const href = `https://www.ebi.ac.uk/ols4/ontologies/${id.split(':')[0].toLowerCase()}/classes?iri=${encodeURIComponent(iri)}`;
+---
+<a class="rounded bg-mark px-1.5 py-0.5 whitespace-nowrap text-ink transition-colors hover:text-accent" href={href}><slot /><span class="ml-1.5 font-mono text-[0.6875rem] text-accent">{id}</span></a>

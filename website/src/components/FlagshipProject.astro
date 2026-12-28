@@ -1,0 +1,15 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import CodeSample from './CodeSample.astro';
+import ProjectRow from './ProjectRow.astro';
+
+interface Props {
+  project: CollectionEntry<'projects'>;
+  headingLevel?: 2 | 3;
+}
+const { project, headingLevel } = Astro.props;
+---
+<div data-category={project.data.category} class="pb-8">
+  <ProjectRow project={project} headingLevel={headingLevel} />
+  <CodeSample />
+</div>

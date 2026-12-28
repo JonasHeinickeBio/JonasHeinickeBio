@@ -2,60 +2,61 @@
 import Base from '../layouts/Base.astro';
 import PageHeader from '../components/PageHeader.astro';
 import PublicationList from '../components/PublicationList.astro';
+import Section from '../components/Section.astro';
 import { CV, LINKS, SITE, SKILLS } from '../consts';
 
 const blocks = [
   { id: 'education', title: 'Education', items: CV.education },
-  { id: 'experience', title: 'Research & projects', items: CV.experience },
+  { id: 'experience', title: 'Research software', items: CV.experience },
+];
+const profiles = [
+  { label: 'GitHub', href: LINKS.github },
+  { label: 'LinkedIn', href: LINKS.linkedin },
+  { label: 'ORCID', href: LINKS.orcid },
+  { label: 'PyPI', href: LINKS.pypi },
 ];
 ---
 <Base title="CV" description="Curriculum vitae of Jonas Heinicke: education, research projects and skills.">
-  <PageHeader eyebrow="Curriculum vitae" title="Jonas Heinicke" lead={`${SITE.role} · ${SITE.affiliation}`}>
-    <button type="button" onclick="window.print()" class="btn btn-ghost no-print mt-6">Print / save as PDF</button>
+  <PageHeader title={SITE.title}>
+    <p>{SITE.role}, {SITE.affiliation}</p>
+    <button type="button" onclick="window.print()" class="btn btn-secondary no-print mt-6 cursor-pointer">Print or save as PDF</button>
   </PageHeader>
 
-  <div class="mt-12 grid gap-12 lg:grid-cols-[1fr_18rem]">
-    <div>
-      {blocks.map((b) => (
-        <section class="mb-12" aria-labelledby={b.id}>
-          <h2 id={b.id} class="section-title">{b.title}</h2>
-          <ol class="mt-6 space-y-8 border-l-2 border-slate-200 pl-6 dark:border-slate-800">
-            {b.items.map((i) => (
-              <li class="relative">
-                <span class="absolute -left-[1.95rem] top-1.5 size-3 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" aria-hidden="true"></span>
-                <h3 class="font-semibold text-slate-900 dark:text-white">{i.title}</h3>
-                <p class="font-mono text-xs text-slate-500 dark:text-slate-400">
-                  {[('org' in i ? i.org : ''), i.period].filter(Boolean).join(' · ')}
-                </p>
-                <div class="prose-md mt-3 text-sm"><ul>{i.points.map((p) => <li>{p}</li>)}</ul></div>
-              </li>
-            ))}
-          </ol>
-        </section>
-      ))}
-
-      <section aria-labelledby="pubs">
-        <h2 id="pubs" class="section-title">Publications & presentations</h2>
-        <div class="mt-6"><PublicationList /></div>
-      </section>
-    </div>
-
-    <aside class="space-y-6 lg:sticky lg:top-24 lg:self-start" aria-label="Skills and links">
-      <div class="card">
-        <h2 class="eyebrow">Skills</h2>
-        <dl class="mt-4 space-y-4 text-sm">
-          {SKILLS.map((s) => (
+  {blocks.map((b) => (
+    <Section id={b.id} title={b.title}>
+      <ol class="rows">
+        {b.items.map((i) => (
+          <li class="grid gap-x-8 gap-y-2 py-6 sm:grid-cols-[minmax(0,1fr)_8rem]">
             <div>
-              <dt class="font-medium text-slate-900 dark:text-white">{s.group}</dt>
-              <dd class="mt-1 leading-relaxed">{s.items.join(' · ')}</dd>
+              <h3 class="text-lg leading-7 font-medium text-ink">{i.title}</h3>
+              <p>{i.org}</p>
+              <ul class="mt-3 list-disc space-y-1 pl-5 marker:text-ink-3">{i.points.map((p) => <li>{p}</li>)}</ul>
             </div>
-          ))}
-        </dl>
-      </div>
-      <div class="card">
-        <h2 class="eyebrow">Online</h2>
-        <ul class="prose-md mt-3 text-sm"><li><a href={LINKS.github}>GitHub</a></li><li><a href={LINKS.linkedin}>LinkedIn</a></li><li><a href={LINKS.orcid}>ORCID</a></li><li><a href={LINKS.pypi}>PyPI: pyeuropepmc</a></li></ul>
-      </div>
-    </aside>
-  </div>
+            <p class="row-start-1 text-sm leading-7 text-ink-3 sm:col-start-2 sm:text-right">{i.period}</p>
+          </li>
+        ))}
+      </ol>
+    </Section>
+  ))}
+
+  <Section id="pubs" title="Publications">
+    <div class="border-b border-line"><PublicationList /></div>
+  </Section>
+
+  <Section id="skills" title="Skills">
+    <dl class="rows">
+      {SKILLS.map((s) => (
+        <div class="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[13rem_minmax(0,1fr)]">
+          <dt class="font-medium text-ink">{s.group}</dt>
+          <dd>{s.items.join(', ')}</dd>
+        </div>
+      ))}
+    </dl>
+  </Section>
+
+  <Section id="online" title="Online">
+    <p class="flex flex-wrap gap-x-6 gap-y-2">
+      {profiles.map((p) => <a class="link" href={p.href}>{p.label}</a>)}
+    </p>
+  </Section>
 </Base>

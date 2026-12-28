@@ -22,7 +22,9 @@ npm run build    # type-check + static build into dist/
 | Projects | `src/content/projects/*.md` (frontmatter: title, description, tags, repo, docs, pypi, featured, order) |
 | Blog posts | `src/content/blog/*.md` (set `draft: true` to hide) |
 | Bio, links, skills, CV entries | `src/consts.ts` |
+| Literature map on the home page | Topics and queries in `scripts/build-literature-map.mjs`; `npm run map` refreshes the counts from Europe PMC |
 | Pages | `src/pages/` |
+| Social preview image | `npm run build`, then `npm run og` |
 | Colours and shared styles | `src/styles/global.css` |
 
 ## Deployment

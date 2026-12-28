@@ -1,0 +1,16 @@
+---
+interface Props {
+  class?: string;
+}
+---
+<span class:list={['relative block shrink-0 overflow-hidden rounded-xl bg-raised', Astro.props.class]}>
+  <span class="absolute inset-0 grid place-items-center font-medium text-ink" aria-hidden="true">JH</span>
+  <img
+    src="https://github.com/JonasHeinickeBio.png?size=160"
+    alt="Jonas Heinicke"
+    width="80"
+    height="80"
+    class="relative size-full object-cover"
+    onerror="this.remove()"
+  />
+</span>
